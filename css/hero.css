@@ -1,0 +1,6 @@
+.hero{min-height:85vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,rgba(255,46,99,.35),transparent 45%),radial-gradient(circle at 10% 90%,rgba(212,255,0,.18),transparent 40%),var(--bg)}
+.tag{color:var(--accent);font-weight:600;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:clamp(3rem,10vw,7rem);line-height:1;margin-bottom:20px}
+.hero h1 span{color:var(--accent2);display:block}
+.hero-text{max-width:560px;color:var(--muted);font-size:1.15rem;margin-bottom:32px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
