@@ -1,0 +1,9 @@
+.form-wrap{max-width:640px}
+form{display:flex;flex-direction:column;gap:8px}
+label{font-weight:600;margin-top:12px}
+input,textarea{background:var(--bg2);border:2px solid #2a2a2a;border-radius:10px;padding:14px;color:var(--text);font:inherit;transition:border-color .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--accent)}
+.erro{color:var(--accent2);min-height:1.2em}
+input.invalido,textarea.invalido{border-color:var(--accent2)}
+form .btn{margin-top:16px;align-self:flex-start}
+.sucesso{color:var(--accent);font-weight:600;margin-top:12px}
