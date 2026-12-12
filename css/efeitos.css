@@ -1,0 +1,2 @@
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
+.reveal.visivel{opacity:1;transform:none}
