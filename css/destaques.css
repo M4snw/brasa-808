@@ -1,0 +1,11 @@
+.grid-destaques{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+
+.destaque{display:block;background:var(--bg2);border:1px solid #222;border-radius:var(--radius);padding:32px;transition:.25s}
+
+.destaque:hover{transform:translateY(-8px);border-color:var(--accent);box-shadow:0 12px 30px rgba(212,255,0,.15)}
+
+.num{font-family:'Anton',sans-serif;font-size:3rem;color:var(--accent2)}
+
+.destaque h3{font-size:1.6rem;margin:8px 0}
+
+.destaque p{color:var(--muted)}
