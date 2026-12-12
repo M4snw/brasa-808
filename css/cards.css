@@ -1,0 +1,12 @@
+.filtros{display:flex;gap:12px;margin-bottom:32px;flex-wrap:wrap}
+.filtro{padding:10px 22px;border-radius:999px;border:2px solid #2a2a2a;background:transparent;color:var(--text);font-weight:600;cursor:pointer;transition:.2s}
+.filtro:hover{border-color:var(--accent)}
+.filtro.active{background:var(--accent);color:#000;border-color:var(--accent)}
+.grid-artistas{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.artist-card{background:var(--bg2);border:1px solid #222;border-radius:var(--radius);padding:28px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.artist-card:hover{transform:translateY(-8px);border-color:var(--accent2);box-shadow:0 12px 30px rgba(255,46,99,.2)}
+.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:'Anton',sans-serif;font-size:2rem;color:#000;background:linear-gradient(135deg,var(--accent),var(--accent2));margin-bottom:16px}
+.artist-card h3{font-size:1.5rem;margin-bottom:6px}
+.badge{display:inline-block;font-size:.8rem;color:var(--accent);margin-bottom:12px;font-weight:600}
+.artist-card p{color:var(--muted)}
+.artist-card.oculto{display:none}
